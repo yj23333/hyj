@@ -40,6 +40,7 @@ The work-detail source says it consolidates four named research sessions: `æ–°ç«
 | `02_TRACK2/P0_3_V2_REAL_VALIDATION_REPORT_20261127.md` | Real three-seed Validation heatmap export and NO-GO weighting decision. |
 | `02_TRACK2/PROJECT_MASTER_CONTEXT_20261126.md` | Master project context and reading order. |
 | `02_TRACK2/ISAR_GSD_ARCHIVE_AUDIT_REPORT_20261126.md` | Server archive integrity, provenance, coordinate and missing-source audit. |
+| `02_TRACK2/ISAR_GSD_P0_OFFLINE_SOURCE_AND_COORDINATE_AUDIT_20261126_EXTRACTED.md` | Readable text extraction of the four-page P0 offline source/coordinate audit DOCX; preserves the incident disclosure. |
 | `02_TRACK2/D2F_ZERO_MEAN_CONTRAST_AND_UNCERTAINTY_DESIGN_20261126.md` | Extracted text of the D2-F mathematical design memo. |
 | `02_TRACK2/PHASE5_9_LOCAL_PROGRESS_20261127.md` | Static PatchMSDNet adaptation identity review. |
 | `02_CODEX/ledger_20261127.md` | Track 2 execution ledger through Phase5-13. |
