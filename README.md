@@ -8,6 +8,7 @@ This repository is the migration hub for the user's ISAR-GSD research project.
 2. Read the [latest research handover](02_TRACK2_RESEARCH/ISAR_GSD_HANDOVER_CONTEXT_20261127.md).
 3. Follow the [new-chat start prompt](00_START_HERE/NEW_CHAT_START_PROMPT.md).
 4. Use the [file and evidence index](00_START_HERE/CHAT_MIGRATION_INDEX.md) to locate source documents and understand what is, and is not, included.
+5. Check the [GitHub file manifest](00_START_HERE/GITHUB_FILE_MANIFEST_20261130.md) and [original archive inventory](04_ARCHIVE_INVENTORY/ORIGINAL_ARCHIVE_INVENTORY_20261130.md) for provenance and binary packages not mirrored here.
 
 ## Research boundary rules
 
