@@ -3,7 +3,7 @@
 Generated: 2026-11-30  
 Repository: https://github.com/yj23333/hyj  
 Branch: main  
-Files listed: 19
+Files listed: 33
 
 The identifiers below are Git object blob SHA-1 values returned by GitHub's tree API. They are **not** SHA-256 checksums of the original source files. This snapshot excludes this manifest file itself to avoid a self-referential hash.
 
@@ -27,7 +27,21 @@ The identifiers below are Git object blob SHA-1 values returned by GitHub's tree
 | `02_TRACK2/PHASE5_9_LOCAL_PROGRESS_20261127.md` | `b80ee2f0164b6539373c2cd4bb06ab5302ab57a7` |
 | `02_TRACK2/PROJECT_MASTER_CONTEXT_20261126.md` | `8dcb6e7a2bb5f2717475bfc18157128aca464088` |
 | `04_ARCHIVE_INVENTORY/ORIGINAL_ARCHIVE_INVENTORY_20261130.md` | `1d6c2ae74a502ee285848e0d772071c5f237b2a0` |
-| `README.md` | `8ac9607e023e2e3d3a984458eb4ea521333ea0ed` |
+| `05_CHAT_ARCHIVE/00_READ_ME_FIRST.md` | `b23cded89488d5ec15d224ccd37ed01b1307e28d` |
+| `05_CHAT_ARCHIVE/01_isar_yanjiu/THREAD_RECONSTRUCTION.md` | `29b1c2fd842975b1c2c96f96b2a0626a1ecf5236` |
+| `05_CHAT_ARCHIVE/02_交接完整性确认/THREAD_RECONSTRUCTION.md` | `31d6f8a9ba6730f31e40ce418821c293799aa357` |
+| `05_CHAT_ARCHIVE/03_zongshu第二线_研究/THREAD_RECONSTRUCTION.md` | `8f0160cce6aeb7606f8ecf314978cc289088a6af` |
+| `05_CHAT_ARCHIVE/04_zhongshu第一线_对比/THREAD_RECONSTRUCTION.md` | `d14955e7294a6862a133d050493bd3429120e0bf` |
+| `05_CHAT_ARCHIVE/05_总结项目状态/THREAD_RECONSTRUCTION.md` | `58def4a62af4ae51ead6f85a1494ce0eaf0c24f3` |
+| `05_CHAT_ARCHIVE/06_TRANSCRIPT_RECOVERY_STATUS.md` | `12f175d6f81c2a2f5f47c551ddcdaaa37901282d` |
+| `05_CHAT_ARCHIVE/07_SOURCE_FILE_REGISTER.md` | `e96cd96139a4c823d9ed401541e9297e6e7122fe` |
+| `05_CHAT_ARCHIVE/SOURCES/CODEX_HANDOFF_2026-11-08.md` | `c13fc589089cc471aba79c4d1ce8b00efe157fad` |
+| `05_CHAT_ARCHIVE/SOURCES/ISAR_GSD_CODEX_NEW_SESSION_HANDOVER_2026-11-25_EXTRACTED.md` | `3647738365f48fcf5f21730967911185f017a565` |
+| `05_CHAT_ARCHIVE/SOURCES/ISAR_GSD_P0_SOURCE_EVIDENCE_AUDIT_2026-11-26_v4_EXTRACTED.md` | `7aeafbb77f82ab01ae55b55913b62d0a1b031ff8` |
+| `05_CHAT_ARCHIVE/SOURCES/ISAR_GSD_project_progress_summary_2026-10-12.txt` | `158edc41f2a4652b9d397d0aee02d7c4091688c5` |
+| `05_CHAT_ARCHIVE/SOURCES/ISAR_GSD_后续横向对比实验执行计划_2026-11-13.md` | `a35a83a5d15f8878976188bb2b37f8239340542d` |
+| `05_CHAT_ARCHIVE/SOURCES/ISAR_GSD_完整科研上下文交接_2026-11-13.md` | `702092152b67712177e8834f27d1c7b1aa3d1a0b` |
+| `README.md` | `8ca241b72bd1f6da05a13bb08ab2deef48b3b72a` |
 
 Historical weekly report imports:
 - `01_TRACK1/WEEKLY_REPORT_2026-11-10.md` was imported from `ZYJ-Group/HYJ:2026/11.10.md`, source blob SHA `8e941b8ab29f4d986c20dc4db0558667d7954f1f`.
