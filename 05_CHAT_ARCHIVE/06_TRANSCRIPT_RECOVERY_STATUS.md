@@ -46,7 +46,25 @@ When the export is available, create one raw JSON file and one readable Markdown
 
 Do not replace the reconstructed dossiers; retain them as navigation/decision summaries and add the exact transcripts beside them.
 
-## 5. Current confidence
+## 5. Exact-transcript recovery route
+
+The most reliable route is to export the original account's ChatGPT history rather than infer messages from Codex logs or project summaries.
+
+On ChatGPT web:
+1. Open the profile menu.
+2. Select Settings.
+3. Select Data controls.
+4. Under Export data, choose Export.
+5. Confirm the export.
+6. When the email/SMS notification arrives, download the ZIP while signed into the same account.
+
+The export can take up to 7 days; the download link from Settings expires after 24 hours. The ZIP contains conversation data in JSON (often conversations.json, or numbered JSON files for larger exports), plus other account data and an export viewer. See the official [OpenAI Help Center instructions](https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data).
+
+**Privacy warning:** this ChatGPT account has been used by multiple people. The full export may contain conversations unrelated to these five ISAR-GSD threads. Do not publish the full export ZIP or the full conversations.json. Provide the export privately for filtering; only the five exact requested conversations and their relevant attachments should be extracted into this public repository.
+
+If the Settings export is unavailable, the OpenAI Privacy Portal also supports a consumer-account data request. The export is a reference archive, not a full account merge: uploading it to another account does not recreate the old conversations as separate sidebar chats. See [transferring exported conversations between accounts](https://help.openai.com/en/articles/9106926-transferring-conversations-from-1-chatgpt-account-to-another-chatgpt-account).
+
+## 6. Current confidence
 
 | Item | Status |
 |---|---|
