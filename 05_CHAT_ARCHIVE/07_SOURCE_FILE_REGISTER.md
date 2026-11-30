@@ -6,6 +6,8 @@ This register separates original/recovered source documents from reconstructed c
 |---|---|---|---|
 | ISAR_GSD_project_progress_summary.txt | 2026-10-12 | Early project-state summary | SOURCES/ |
 | CODEX_HANDOFF.md | 2026-11-08 | Workspace/engineering handover; based partly on an earlier 52-page chat history | SOURCES/ |
+| ISAR_GSD_CODEX_NEW_SESSION_HANDOVER_20261125.docx | 2026-11-25 | Extracted Codex session handover; DOCX binary not mirrored | SOURCES/ |
+| ISAR_GSD_P0_SOURCE_EVIDENCE_AUDIT_20261126_v4.docx | 2026-11-26 | Extracted P0 source/coordinate/semantics audit; DOCX binary not mirrored | SOURCES/ |
 | ISAR_GSD_完整科研上下文交接_2026-11-13.md | 2026-11-13 | Comprehensive research handover, not transcript | SOURCES/ |
 | ISAR_GSD_后续横向对比实验执行计划_2026-11-13.md | 2026-11-13 | Formal comparison execution plan | SOURCES/ |
 | ISAR_GSD_GPT_READABLE_HANDOFF_20261124.md | 2026-11-24 | Large frozen Track 1 handover | Existing: 01_TRACK1/ |
